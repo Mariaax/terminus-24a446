@@ -1,0 +1,12 @@
+This repository is a modified copy of Terminus by the Revealer team
+(https://github.com/Revealer-team/Terminus), licensed under GNU GPL v3.0.
+See LICENSE.txt.
+
+Changes from the upstream tree:
+  - added device profile rows for iPhone14,4 / 24A446 and iPad13,18 / 24A446
+    in sources/krw/target_profile.m (status: candidate, not hardware-validated)
+  - added device_profiles/iphone14,4-24a446.json and ipad13,18-24a446.json
+  - added a shared Xcode scheme and an unsigned-IPA CI workflow
+  - removed the upstream README
+
+No warranty. These profiles have not been validated on hardware.
